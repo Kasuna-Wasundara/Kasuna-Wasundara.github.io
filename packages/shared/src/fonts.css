@@ -1,0 +1,14 @@
+﻿/* Body and fallback headline font: Sora (SIL OFL), variable weight, self-hosted. */
+@font-face{font-family:'Sora';src:url('/fonts/Sora-var.woff2') format('woff2');font-weight:100 800;font-style:normal;font-display:swap}
+
+/* Headline font: Blauer Nue (commercial, by Webhance). It is not bundled.
+   It is used automatically when installed on the visitor's machine. To ship it with the site,
+   buy a web license, put the woff2 files in apps/site/public/fonts and apps/admin/public/fonts,
+   then add the url() sources below (file names are examples):
+     src: local('Blauer Nue'), url('/fonts/BlauerNue-Medium.woff2') format('woff2');
+*/
+@font-face{font-family:'Blauer Nue';src:local('Blauer Nue Medium'),local('BlauerNue-Medium'),local('Blauer Nue');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Blauer Nue';src:local('Blauer Nue SemiBold'),local('BlauerNue-SemiBold'),local('Blauer Nue Semibold'),local('Blauer Nue');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Blauer Nue';src:local('Blauer Nue Bold'),local('BlauerNue-Bold'),local('Blauer Nue');font-weight:700;font-style:normal;font-display:swap}
+
+@font-face{font-family:'Instrument Serif';src:url('/fonts/InstrumentSerif-Italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}

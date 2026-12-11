@@ -1,0 +1,6 @@
+﻿insert into public.works (slug,title,description,client,date,categories,tools,link_url,size,art,featured,published,sort) values
+('kingswood-media-website','Kingswood Media website','Graphics and visual layout for the Kingswood Media Network website, the home of the school''s media coverage.','Kingswood Media Network','2025-06-01','{graphic}','{Photoshop,Illustrator,Figma}','https://kingswoodmedia.net','md','a1',true,true,1),
+('aswanna-26-trailer','Aswanna’26 trailer','The official trailer for Aswanna’26, cut and graded for the opening night screen and social media.','Kingswood College','2026-03-01','{video}','{"Premiere Pro","After Effects"}',null,'md','a2',true,true,2),
+('aswanna-26-poster-campaign','Aswanna’26 poster campaign','A series of posters announcing Aswanna’26 across campus and social media.','Kingswood College','2026-02-01','{graphic}','{Photoshop,Illustrator}',null,'md','a3',true,true,3),
+('school-societies-and-outside-projects','School societies and outside projects','Posters, edits and motion pieces made for school societies and independent creative collaborations.','Various','2026-01-01','{graphic,video,motion}','{Photoshop,"Premiere Pro","After Effects"}',null,'lg','a4',false,true,4)
+on conflict (slug) do nothing;
